@@ -1,0 +1,35 @@
+[
+  {
+    "id": "133",
+    "name": "Rithika",
+    "age": 35,
+    "email": "rithikasaravanakumar005@gmail.com",
+    "course": "B.E CSE",
+    "marks": [
+      45.0,
+      89.0,
+      67.0,
+      37.0
+    ],
+    "total": 238.0,
+    "average": 59.5,
+    "grade": "D"
+  },
+  {
+    "id": "23",
+    "name": "Riyaansh",
+    "age": 2,
+    "email": "riyaan22@gmail.com",
+    "course": "B.E (ECE)",
+    "marks": [
+      89.0,
+      90.0,
+      91.0,
+      94.0,
+      96.0
+    ],
+    "total": 460.0,
+    "average": 92.0,
+    "grade": "A+"
+  }
+]
